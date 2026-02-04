@@ -1,0 +1,34 @@
+2026-02-04 21:15:06,327 - __main__ - ERROR - Failed to initialize trading bot: API credentials not found in environment variables
+2026-02-04 21:20:15,263 - __main__ - ERROR - Failed to initialize trading bot: API credentials not found in environment variables
+2026-02-04 21:31:10,889 - __main__ - INFO - Trading Bot initialized successfully
+2026-02-04 21:31:32,380 - __main__ - INFO - Trading Bot initialized successfully
+2026-02-04 21:32:58,378 - __main__ - INFO - Trading Bot initialized successfully
+2026-02-04 21:33:01,393 - __main__ - INFO - Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1770220981392, 'signature': 'f76d98988ee590d955d1e2b814b268c71d65a30e3dc0df55fdaa7437de61e950'}
+2026-02-04 21:33:02,040 - __main__ - INFO - API Response: 400 - {"code":-1021,"msg":"Timestamp for this request is outside of the recvWindow."}
+2026-02-04 21:33:02,041 - __main__ - ERROR - API Error: 400 - {"code":-1021,"msg":"Timestamp for this request is outside of the recvWindow."}
+2026-02-04 21:33:02,041 - __main__ - ERROR - Error placing order: API Error: 400 - {"code":-1021,"msg":"Timestamp for this request is outside of the recvWindow."}
+2026-02-04 21:33:02,041 - __main__ - ERROR - Failed to place order: API Error: 400 - {"code":-1021,"msg":"Timestamp for this request is outside of the recvWindow."}
+2026-02-04 21:33:55,545 - __main__ - INFO - Server time offset calculated: 6669ms
+2026-02-04 21:33:55,546 - __main__ - INFO - Trading Bot initialized successfully
+2026-02-04 21:34:00,472 - __main__ - INFO - Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1770221047141, 'recvWindow': 5000, 'signature': '093fe57517f310401c2ce803c8ff9a1a6f53aae599897c7d06ece3e59ff9bcfb'}
+2026-02-04 21:34:01,331 - __main__ - INFO - API Response: 400 - {"code":-1022,"msg":"Signature for this request is not valid."}
+2026-02-04 21:34:01,331 - __main__ - ERROR - API Error: 400 - {"code":-1022,"msg":"Signature for this request is not valid."}
+2026-02-04 21:34:01,331 - __main__ - ERROR - Error placing order: API Error: 400 - {"code":-1022,"msg":"Signature for this request is not valid."}
+2026-02-04 21:34:01,331 - __main__ - ERROR - Failed to place order: API Error: 400 - {"code":-1022,"msg":"Signature for this request is not valid."}
+2026-02-04 21:35:03,723 - __main__ - INFO - Server time offset calculated: 7232ms
+2026-02-04 21:35:03,723 - __main__ - INFO - Trading Bot initialized successfully
+2026-02-04 21:35:04,633 - __main__ - INFO - Placing order: symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1770221111865&recvWindow=5000&signature=647b7a90825235237464e9885f87d7742420bca0eff4f0c85e2d6e99af6b32f5
+2026-02-04 21:35:04,786 - __main__ - INFO - API Response: 400 - {"code":-4164,"msg":"Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-02-04 21:35:04,786 - __main__ - ERROR - API Error: 400 - {"code":-4164,"msg":"Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-02-04 21:35:04,787 - __main__ - ERROR - Error placing order: API Error: 400 - {"code":-4164,"msg":"Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-02-04 21:35:04,787 - __main__ - ERROR - Failed to place order: API Error: 400 - {"code":-4164,"msg":"Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-02-04 21:35:28,482 - __main__ - INFO - Server time offset calculated: 7280ms
+2026-02-04 21:35:28,483 - __main__ - INFO - Trading Bot initialized successfully
+2026-02-04 21:35:29,333 - __main__ - INFO - Placing order: symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.002&timestamp=1770221136613&recvWindow=5000&signature=6084f93eca3935206ceffd23b94c326bb493a409019298a1982f057a5b13fd53
+2026-02-04 21:35:29,463 - __main__ - INFO - API Response: 200 - {"orderId":12114271008,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"PWPXB8V3dUPVoJB4q2BgZ4","price":"0.00","avgPrice":"0.00","origQty":"0.002","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1770221136749}
+2026-02-04 21:35:47,448 - __main__ - INFO - Server time offset calculated: 7034ms
+2026-02-04 21:35:47,448 - __main__ - INFO - Trading Bot initialized successfully
+2026-02-04 21:35:50,008 - __main__ - INFO - Placing order: symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.002&timestamp=1770221157042&recvWindow=5000&signature=d4c7026899aa686d506ac1e2c2139738348cd6d42adecabe6aef37447f328e59
+2026-02-04 21:35:51,281 - __main__ - INFO - API Response: 200 - {"orderId":12114277801,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"UdEJa7qplvI3RwjrDZpGb2","price":"0.00","avgPrice":"0.00","origQty":"0.002","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1770221157917}
+2026-02-04 21:36:29,766 - __main__ - INFO - Server time offset calculated: 7283ms
+2026-02-04 21:36:29,767 - __main__ - INFO - Trading Bot initialized successfully
